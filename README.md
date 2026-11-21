@@ -1,5 +1,7 @@
 # Internal Control Checklist
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Checklist of internal controls for a small business — cash handling, invoicing, stock, approvals and records — with a score (ticked / 20) and per-category progress, saved locally. **Estimate only — verify with your CA / contract.**
 
 ## Run
